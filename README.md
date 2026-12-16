@@ -1,12 +1,12 @@
 # 星潮：零时反击 · ZERO TIDE
 
-[**开始游戏**](https://ottodeng.github.io/zero-tide/)　·　[看一场能接管的绝境战](https://ottodeng.github.io/zero-tide/#demo)　·　[训练场](https://ottodeng.github.io/zero-tide/#practice)
+[**开始游戏**](https://htmlpreview.github.io/?https://github.com/ottodeng/zero-tide/blob/main/index.html)　·　[看一场能接管的绝境战](https://htmlpreview.github.io/?https://github.com/ottodeng/zero-tide/blob/main/index.html#demo)　·　[训练场](https://htmlpreview.github.io/?https://github.com/ottodeng/zero-tide/blob/main/index.html#practice)
 
 ![星港的三位领航员：潮羽、炽岩和夜绫](media/combat.webp)
 
 一场 3D 星港首领战。迎着玄鳐的星雨极闪，时间慢到 5%，再按一下普攻，把整片弹幕送回去。**每局只有一次大招。** 现在用它打掉双卫，还是等到最后一滴血？也可以保留到通关，拿到「零大招通关」结算。
 
-游戏可在手机和电脑上直接玩。离线时下载整个项目，打开根目录 `index.html` 即可。需要支持 WebGL 2 的浏览器，不需要账号、服务端或联网加载的素材。音乐和音效由 Web Audio 实时生成，首次点击或按键后开启。设置和独立通关纪录只保存在当前浏览器中。
+上方试玩入口通过第三方 HTML Preview 直接加载本仓库的 `index.html`，适用于手机和电脑。离线时下载整个项目，打开根目录 `index.html` 即可。需要支持 WebGL 2 的浏览器，不需要账号、服务端或联网加载的素材。音乐和音效由 Web Audio 实时生成，首次点击或按键后开启。设置和独立通关纪录只保存在当前浏览器中。
 
 ## 选谁出战
 
@@ -37,8 +37,8 @@
 
 ## 模式
 
-- [强袭](https://ottodeng.github.io/zero-tide/#start)：三阶段，没有倒计时。先击破双翼卫解除首领减伤，金色韧性条打满后趁破势追击，最后留在收缩的安全区内。
-- [绝境](https://ottodeng.github.io/zero-tide/#hard)：90 秒，极闪窗口由 235 ms 缩到 153 ms。最后阶段有两道时锁，需要两次极闪接反击，不能用大招绕过。
+- [强袭](https://htmlpreview.github.io/?https://github.com/ottodeng/zero-tide/blob/main/index.html#start)：三阶段，没有倒计时。先击破双翼卫解除首领减伤，金色韧性条打满后趁破势追击，最后留在收缩的安全区内。
+- [绝境](https://htmlpreview.github.io/?https://github.com/ottodeng/zero-tide/blob/main/index.html#hard)：90 秒，极闪窗口由 235 ms 缩到 153 ms。最后阶段有两道时锁，需要两次极闪接反击，不能用大招绕过。
 - 训练场：不掉血，攒能速度翻倍。也遵守一次大招的限制，点「重置训练」重新试招。
 - 实战演示：每名角色都有一套独立的 60 Hz 绝境操作记录。按战斗键、移动或点「接管」即可接着打。没有额外伤害或资源，演示与接管局不写入最佳纪录。
 
