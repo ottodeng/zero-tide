@@ -1,0 +1,18 @@
+{
+  "name": "zero-tide",
+  "version": "4.0.0",
+  "description": "星潮：零时反击 — three pilots, one ultimate, an offline 3D boss fight",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

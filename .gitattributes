@@ -1,0 +1,3 @@
+# The root game is reproducibly bundled from src/ and the included Three.js shaders.
+/index.html linguist-generated=true -diff
+*.webp binary

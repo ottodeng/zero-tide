@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,height=device-height,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#06132a">
+<meta name="description" content="三名领航员，三套普攻，每局只能放一次专属大招。极闪反击，挑战三阶段玄鳐。支持键鼠与触屏。">
+<title>星潮：零时反击 · Zero Tide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 50 50'%3E%3Crect width='50' height='50' rx='12' fill='%23081932'/%3E%3Cpath fill='%23ffc65e' d='M3 10Q18 10 25 23Q31 10 47 10Q39 25 31 26L25 42L19 26Q10 24 3 10'/%3E%3C/svg%3E">
+<style>/*style*/</style></head>
+<body>
+<svg id="symbols" width="0" height="0" aria-hidden="true"><defs>
+<symbol id="i-crest" viewBox="0 0 64 64"><path fill="currentColor" stroke="none" d="M3 9C23 14 25 16 32 29 41 12 53 11 62 9L51 24 39 29 32 53 25 29 13 24ZM15 32L23 35 27 49ZM49 32 41 35 37 49ZM32 7 36 16 32 23 28 16Z"/><path d="M7 24A26 26 0 1 0 57 24M19 8Q31 2 45 8" stroke-width="1.6"/></symbol>
+<symbol id="i-sound" viewBox="0 0 32 32"><path d="M4 12H10L17 6V26L10 20H4Z" fill="currentColor" stroke-width="1.2"/><path d="M21 11Q25 16 21 21M24.8 7.5Q32 16 24.8 24.5"/></symbol>
+<symbol id="i-mute" viewBox="0 0 32 32"><path d="M4 12H10L17 6V26L10 20H4Z" fill="currentColor" stroke-width="1.2"/><path d="M22 12L29 20M22 20L29 12"/></symbol>
+<symbol id="i-pause" viewBox="0 0 32 32"><path d="M10 7V25M22 7V25" stroke-width="5"/></symbol>
+<symbol id="i-full" viewBox="0 0 32 32"><path d="M5 13V6H12M20 6H27V13M27 19V26H20M12 26H5V19" stroke-width="2.6"/></symbol>
+<symbol id="i-gear" viewBox="0 0 32 32"><path d="M13.3 3H18.7L20 6.6L23.4 8.5L27 8L29 12.8L26.3 15V18L29 20L26.6 24.6 23 24L19.8 25.7L18.3 29H13.4L12 25.7L9 24L5 24.6L2.8 20 5.6 17.6V14.6L3 12.5 5.1 7.8 9 8.4 12.1 6.7Z"/><circle cx="16" cy="16" r="4.5"/></symbol>
+<symbol id="i-close" viewBox="0 0 32 32"><path d="M7 7L25 25M25 7L7 25"/></symbol>
+<symbol id="i-help" viewBox="0 0 32 32"><path d="M4 7L8 6Q12 6 16 9 21 5 28 7V25Q22 23 16 26 10 23 4 25ZM16 9V26M8 12L12 13M8 16L12 17M20 13L24 12M20 17L24 16"/></symbol>
+<symbol id="i-launch" viewBox="0 0 40 40"><path fill="currentColor" stroke="none" d="M3 17L36 4 22 37 18 24 29 11 15 21Z"/><path d="M4 31L11 24M10 36L15 30"/></symbol>
+<symbol id="i-aim" viewBox="0 0 40 40"><circle cx="20" cy="20" r="13.8"/><path d="M20 1V11M20 29V39M1 20H11M29 20H39"/><path d="M20 13L25 20L20 27L15 20Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-next" viewBox="0 0 32 32"><path d="M5 7L14 16 5 25M16 7L25 16 16 25" stroke-width="3.2"/></symbol>
+<symbol id="i-combo" viewBox="0 0 56 56"><path stroke="none" fill="currentColor" d="M6 49Q12 23 49 6Q25 24 17 41ZM20 49Q24 33 53 15L29 44ZM4 33Q9 17 35 8Q13 21 4 33ZM37 33L39 40 47 42 39 45 36 53 34 45 27 42 34 39Z"/></symbol>
+<symbol id="i-dash" viewBox="0 0 56 56"><path stroke="none" fill="currentColor" d="M8 15L28 23 49 8 40 29 28 37 13 31 29 31 39 22 28 28ZM2 27L13 24 24 29 12 29ZM6 40L17 34L28 40 39 32 35 41 26 48 17 42ZM4 18 29 11 24 16 15 19Z"/></symbol>
+<symbol id="i-call" viewBox="0 0 64 64"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M2 34Q4 21 18 19C35 16 37 32 49 30Q48 24 42 20Q55 18 56 27Q58 25 63 24Q59 28 57 35C50 46 39 47 27 45Q23 51 11 53L18 42Q3 41 2 34ZM4 34Q11 39 21 38L18 37Q9 36 4 34ZM17 28A2.5 2.5 0 1 0 17.1 28ZM31 35Q44 44 54 34Q43 41 31 35ZM31 2 34 11 43 14 34 16 31 24 29 16 19 14 28 11Z"/><path d="M9 48Q28 57 50 49M26 56Q37 58 43 55" stroke-width="1.7"/></symbol>
+<symbol id="i-orbit" viewBox="0 0 44 44"><circle cx="22" cy="22" r="14.6"/><ellipse cx="22" cy="22" rx="22" ry="5.4" transform="rotate(-31 22 22)"/><path d="M22 15 24 20 29 22 24 24 22 29 20 24 15 22 20 20Z" fill="currentColor" stroke="none"/></symbol>
+<symbol id="i-heart" viewBox="0 0 56 56"><path d="M28 46 8 27C-2 8 22 6 28 18C37 4 57 11 48 27Z" stroke-width="3.4"/><path d="M4 28H18L22 22 28 35 32 27H52" stroke-width="3.1"/></symbol>
+<symbol id="i-clock" viewBox="0 0 32 32"><path d="M11 4H21M16 4V7M24 11 27 8M16 12V18L20 20"/><circle cx="16" cy="18" r="10.9"/></symbol>
+<symbol id="i-rift" viewBox="0 0 64 64"><path fill="currentColor" stroke="none" d="M3 49 26 29 14 6 32 23 60 4 38 30 53 51 31 36ZM5 57 35 39 41 43ZM42 26 60 21 46 32ZM11 19 20 27 5 31ZM29 55 42 47 34 59Z"/><path d="m5 12 52 39M18 46 45 19"/></symbol>
+<symbol id="i-sun" viewBox="0 0 64 64"><path stroke-width="3" d="M9 34A20 20 0 0 1 40 19M13 48A20 20 0 0 0 47 37"/><path stroke="none" fill="currentColor" d="M36 14 57 2 43 21 61 14 44 33 43 24ZM17 47 7 58 33 50 18 55 33 58 6 62ZM4 43 9 51 2 49Z"/><circle cx="27.5" cy="35.5" r="13.3" fill="currentColor"/><path d="M43 30 51 21M20 20 40 5"/></symbol>
+<symbol id="i-reverse" viewBox="0 0 64 64"><path stroke-width="4.8" d="M38 7a25 25 0 1 1-25 8M13 27V14H1M44 20H26l-7 10 7 10h18"/><path fill="currentColor" stroke="none" d="M11 32 35 18V26H54V37H35V46Z"/></symbol>
+</defs></svg>
+<canvas id="stage" aria-label="星潮：零时反击，三维动作首领战"></canvas>
+<div id="vignette"></div>
+<div id="home" hidden>
+ <div class="brand"><svg class="ico"><use href="#i-crest"/></svg><span>YANVERSE<small>STUDIO</small></span></div>
+ <div class="tools">
+  <button class="tool info" data-action="help" title="战斗手册" aria-label="战斗手册"><svg class="ico"><use href="#i-help"/></svg></button>
+  <button class="tool" data-action="audio" title="声音 M" aria-label="声音"><svg class="ico"><use href="#i-sound"/></svg></button>
+  <button class="tool" data-action="full" title="全屏 F" aria-label="全屏"><svg class="ico"><use href="#i-full"/></svg></button>
+  <button class="tool" data-action="settings" title="设置" aria-label="设置"><svg class="ico"><use href="#i-gear"/></svg></button>
+ </div>
+ <main id="menu">
+ <div class="logo" role="img" aria-label="星潮 零时反击 Zero Tide">
+ <svg viewBox="0 0 520 271" aria-hidden="true">
+ <defs><linearGradient id="titlefill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffffff"/><stop offset=".53" stop-color="#f0fdff"/><stop offset=".83" stop-color="#9bdaf2"/><stop offset="1" stop-color="#dfffff"/></linearGradient>
+ <linearGradient id="sunfill" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#fff1bb"/><stop offset=".74" stop-color="#ffb54b"/><stop offset="1" stop-color="#fff0af"/></linearGradient></defs>
+ <g transform="translate(30,21) skewX(-13)" fill="url(#titlefill)" fill-rule="evenodd">
+ <path d="M51 20H207V94H113L95 113H111V99H144V113H210L195 132H144V144H200L187 162H144V175H224L208 195H12L27 175H111V162H54L65 144H111V132H72L56 148 22 149 73 98H100L103 94H44V28ZM78 38V49H177V38ZM78 65V76H177V65Z"/>
+ <path d="M248 20H275L302 54H267ZM238 65H264L286 94H251ZM247 115H277L255 178 234 196H214L235 164ZM329 10H357V29H392L380 49H357V60H387V143H357V154H389L380 173H357V198H329V173H282L291 154H329V143H296V60H329V49H297L305 29H329ZM321 78V92H362V78ZM321 109V124H362V109ZM401 21H475V181L457 198H422L437 176H448V145H418L407 180 380 199 388 175 401 127ZM427 44V72H448V44ZM427 91V118H448V91Z"/>
+ </g>
+ <path fill="url(#sunfill)" d="M0 222Q83 177 259 149L233 155Q77 190 0 222ZM383 33Q478 3 513 17Q468 12 389 39ZM216 16 222 39 247 45 222 51 216 74 210 51 187 45 210 39ZM496 160L499 172 512 175 499 178 496 190 493 178 480 175 493 172Z"/>
+ <path d="M46 243H127L144 246 127 249H46L64 246ZM474 243H393L376 246 393 249H474L456 246Z" fill="url(#sunfill)"/>
+ <text x="265" y="263" fill="#ffdd8e" text-anchor="middle" font-size="39" font-weight="900" letter-spacing="11">零时反击</text>
+ </svg>
+ </div>
+ <div class="latin"><i></i> Z E R O &nbsp; T I D E <i></i></div>
+ <section class="selection" aria-label="选择出战角色">
+   <div id="roster" role="group" aria-label="选择出战角色"></div>
+   <div id="loadout" aria-live="polite"></div>
+ </section>
+ <div class="homeButtons"><button data-action="start" class="primary"><svg class="ico"><use href="#i-launch"/></svg><strong>强袭</strong><svg class="ico arrow"><use href="#i-next"/></svg></button><button data-action="practice" class="secondary"><svg class="ico"><use href="#i-aim"/></svg><strong>训练场</strong></button></div>
+ <button data-action="hard" id="hard" class="hard"><svg class="ico"><use href="#i-orbit"/></svg> 绝境挑战 · 限时 90 秒 <span>›</span></button>
+ </main>
+ <button class="demoStart" data-action="demo"><svg class="ico" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17.7"/><path d="M16 11 30 20 16 29Z" fill="currentColor"/></svg><span><b id="watch"></b><small>演示 · 可接管</small></span></button>
+ <div class="credit"><span class="gem"></span><span id="record">日蚀之海 &nbsp; / &nbsp; 玄鳐讨伐战</span></div>
+ <div class="homeFoot" id="homeFoot"></div>
+</div>
+<div id="hud" hidden>
+ <section id="normalHud">
+  <div id="life">
+   <div class="portrait" id="avatar"></div>
+   <div class="lifeInfo"><div class="pilotLine"><b id="pilotName"></b><span id="pilotCode"></span><em id="numHP">100 / 100</em></div>
+   <div class="meter lifeBar"><i id="hpWait"></i><i id="hp"></i></div>
+   <div class="meter eBar"><i id="energy"></i></div>
+   <div class="powerLine"><span id="levelEnergy">星能 0%</span><span id="reserve"></span></div></div>
+  </div>
+  <div id="objective"><span id="sect"></span><h3 id="mission"></h3><div class="meter bossBar" hidden><i id="bossWait"></i><i id="bossHP"></i></div><div class="meter poise" hidden><i id="poise"></i></div></div>
+  <div class="tools hudtools"><div id="clock"><svg class="ico"><use href="#i-clock"/></svg><span id="elapsed"></span></div><button class="tool" data-action="pause" title="暂停 Esc" aria-label="暂停"><svg class="ico"><use href="#i-pause"/></svg></button></div>
+  <div id="practiceTools" hidden><button data-action="dummy" id="dummy"></button><button data-action="again">重置训练</button><button data-action="exit">退出训练</button></div>
+  <button data-action="listen" id="demoSound" hidden><svg class="ico"><use href="#i-sound"/></svg>开启声音</button>
+  <button data-action="takeover" id="demoBadge" hidden>演示中　<span>接管 ›</span></button>
+  <div id="chain"><b id="styleGrade">S</b><div><strong id="chainNo">0</strong><span>连击</span><i id="chainTime"></i></div></div>
+  <div id="joy"><b></b></div>
+  <button id="swapTarget" data-key="swap" hidden><svg class="ico"><use href="#i-aim"/></svg><kbd>Q</kbd>切换</button>
+  <div id="onField"></div>
+
+  <div id="hint"></div>
+  <div id="brief"><span></span><b></b><small></small></div>
+  <div id="warning"></div>
+ </section>
+ <div id="letter"><div id="skillName"><small></small><b></b><em></em></div></div>
+ <div id="zero" hidden><div class="zeroSigil"><svg class="ico"><use href="#i-clock"/></svg><span id="zeroTime"></span></div><div><small id="zeroTag"></small><b id="zeroTitle"></b><span id="prompt"></span><i id="zeroMeter"></i></div></div>
+ <div class="abilities" id="abilities"></div>
+ <button id="resonate" data-key="combo" hidden aria-label="瞬爆"><i id="resKey">J</i><b id="resName">瞬爆</b></button>
+ <div id="ending" hidden><small>ZERO TIDE</small><b>日蚀击破</b></div>
+</div>
+<div id="floating"></div>
+<div id="notice"></div>
+<div id="panels" hidden></div>
+<section id="loading"><div class="pulseIcon"><svg class="ico"><use href="#i-crest"/></svg></div><b>星潮</b><small>正在接入日蚀之海</small><i></i></section>
+<!--bundle-->
+</body></html>
